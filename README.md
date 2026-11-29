@@ -102,6 +102,10 @@ dynamic, size-aware UI with scroll, command history, `CHANGELOG.md`, version
 
 ## Documentation
 
+- [Architecture](./docs/ARCHITECTURE.md)
+- [Roadmap](./ROADMAP.md)
+- [Changelog](./CHANGELOG.md)
+- [Security policy](./SECURITY.md)
 - [Contributing guide](./CONTRIBUTING.md)
 - [Code of conduct](./CODE_OF_CONDUCT.md)
 - [Issue templates](./.github/ISSUE_TEMPLATE)
