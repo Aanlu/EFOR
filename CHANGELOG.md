@@ -3,6 +3,9 @@
 All notable changes to this project are documented here. The format is based
 on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Dates use ISO 8601.
 
+Release tracking: [#6](https://github.com/Aanlu/EFOR/issues/6).
+Plans are tracked in [ROADMAP.md](./ROADMAP.md).
+
 ## [Unreleased]
 
 ### Added
@@ -20,13 +23,5 @@ on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Dates use ISO 8601.
 
 - Console rendering now delegates footer text to `app_state_footer_text()`.
 - Test targets keep assertions active in Release builds.
-
-## [Planned for v0.3.0]
-
-- Console width and height stored in `AppState` (#21).
-- Dynamic visible item count with scroll.
-- Layered rendering helpers and dirty flags.
-- Command history with arrow keys.
-- Version bump, final changelog entry and pre-release tag with a Windows build.
 
 [Unreleased]: https://github.com/Aanlu/EFOR/compare/main...HEAD
