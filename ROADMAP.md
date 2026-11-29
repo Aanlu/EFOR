@@ -2,6 +2,7 @@
 
 The release-level tracking issue is [#6](https://github.com/Aanlu/EFOR/issues/6).
 This file summarizes its phases; the issue is the source of truth for checkboxes.
+Status: in development. [CHANGELOG.md](./CHANGELOG.md) records only merged changes.
 
 ## v0.3.0 — Event-driven core and dynamic UI
 
